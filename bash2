@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+Required_Age=18
+
+read -p "please enter your username:" NAME
+
+read -p "please enter your age:" AGE
